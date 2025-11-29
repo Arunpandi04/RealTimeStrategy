@@ -45,5 +45,4 @@ To change tile size or visuals edit src/components/Grid.tsx.
 
 
 
-
-![alt text](image.png)
+<img width="998" height="838" alt="image" src="https://github.com/user-attachments/assets/b4878d3b-2b1d-4d8d-9037-cf84ab148d0c" />
